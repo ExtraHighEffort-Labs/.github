@@ -16,7 +16,7 @@
 
 See how long a coding plan will last and what each project would cost at API rates. The desktop app reads usage records on your computer and keeps subscription fees separate from estimates.
 
-[Download myBurnRate](https://github.com/ExtraHighEffort/myBurnRate/releases/latest) · [Supported tools](https://github.com/ExtraHighEffort/myBurnRate#supported-tools) · [Source](https://github.com/ExtraHighEffort/myBurnRate)
+[Download myBurnRate](https://github.com/ExtraHighEffort-Labs/myBurnRate/releases/latest) · [Supported tools](https://github.com/ExtraHighEffort-Labs/myBurnRate#supported-tools) · [Source](https://github.com/ExtraHighEffort-Labs/myBurnRate)
 
 ## DeepSeek Harness ACP
 
