@@ -12,6 +12,11 @@
   <a href="https://github.com/ExtraHighEffort-Labs/deepseek-harness-acp">DeepSeek Harness ACP</a>
 </p>
 
+<p align="center">
+  <a href="https://x.com/ExtraHighEffort" title="ExtraHighEffort on X"><img src="https://extrahigheffort-labs.github.io/x.svg" width="36" height="36" alt="ExtraHighEffort on X"></a>&nbsp;&nbsp;
+  <a href="https://www.instagram.com/extrahigheffort/" title="ExtraHighEffort on Instagram"><img src="https://extrahigheffort-labs.github.io/instagram.svg" width="36" height="36" alt="ExtraHighEffort on Instagram"></a>
+</p>
+
 ## myBurnRate
 
 See how long a coding plan will last and what each project would cost at API rates. The desktop app reads usage records on your computer and keeps subscription fees separate from estimates.
