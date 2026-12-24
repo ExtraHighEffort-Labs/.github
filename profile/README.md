@@ -21,13 +21,17 @@
 
 **Is your AI plan worth it?** Compare a &#36;200 subscription with the estimated cost of the same usage at public API rates, whether that’s &#36;500 or &#36;5,000. Track usage across computers, forecast limits and find a backup tool to cover the gap until reset.
 
-[Try the forecast](https://extrahigheffort-labs.github.io/myburnrate/#forecast) · [Setup](https://extrahigheffort-labs.github.io/myburnrate/#install) · [Latest release](https://github.com/ExtraHighEffort-Labs/myBurnRate/releases/latest)
+**[What changed this month?](https://extrahigheffort-labs.github.io/myburnrate/#changes)** On Windows, spot gaps in a total, separate usage changes from rate changes, set monthly project targets and try another plan price against the same usage.
+
+[Try the forecast](https://extrahigheffort-labs.github.io/myburnrate/#forecast) · [Setup](https://extrahigheffort-labs.github.io/myburnrate/#install) · [Stable v0.6.44](https://github.com/ExtraHighEffort-Labs/myBurnRate/releases/tag/v0.6.44)
 
 ## [CostWire](https://github.com/ExtraHighEffort-Labs/costwire)
 
 **Which apps pay for themselves?** Split AI bills, hosting and subscriptions across products. Compare revenue with fees and tracked costs to see each app’s margin and break-even point. CostWire is free, open source and runs on your computer without changes to your app.
 
-[Explore sample margins](https://extrahigheffort-labs.github.io/costwire/demo/revenue/) · [Setup](https://extrahigheffort-labs.github.io/costwire/#install) · [Latest release](https://github.com/ExtraHighEffort-Labs/costwire/releases/latest)
+**[What made the bill jump?](https://extrahigheffort-labs.github.io/costwire/demo/alerts/8/)** Trace a spike to the project, model or key behind it. Compare periods and see whether usage or prices changed when a provider reports both.
+
+[Explore sample margins](https://extrahigheffort-labs.github.io/costwire/demo/revenue/) · [Setup](https://extrahigheffort-labs.github.io/costwire/#install) · [Stable v0.1.110](https://github.com/ExtraHighEffort-Labs/costwire/releases/tag/v0.1.110)
 
 ## [DeepSeek Harness ACP](https://github.com/ExtraHighEffort-Labs/deepseek-harness-acp)
 
