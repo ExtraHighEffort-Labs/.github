@@ -33,9 +33,9 @@
 
 **Run native DeepSeek agents in T3 Code.** Assign tasks to teammates in parallel, review plans and diffs, approve or stop commands, and resume saved sessions. The adapter supports the ACP v2 preview and includes account billing safeguards.
 
-**New in the [v0.0.104 beta](https://extrahigheffort-labs.github.io/deepseek-harness-acp/#beta)** · Steer a running task, branch a completed exchange and inspect token usage per turn in compatible ACP v2 clients.
+**New in [v0.0.104](https://extrahigheffort-labs.github.io/deepseek-harness-acp/#interactive)** · Steer a running task, branch a completed exchange and inspect token usage per turn in compatible ACP v2 clients.
 
-[Try a code review](https://extrahigheffort-labs.github.io/deepseek-harness-acp/#demo) · [Setup](https://extrahigheffort-labs.github.io/deepseek-harness-acp/#install) · [Stable v0.0.103](https://github.com/ExtraHighEffort-Labs/deepseek-harness-acp/releases/tag/v0.0.103) · [Beta notes](https://github.com/ExtraHighEffort-Labs/deepseek-harness-acp/releases/tag/v0.0.104)
+[Try a code review](https://extrahigheffort-labs.github.io/deepseek-harness-acp/#demo) · [Setup](https://extrahigheffort-labs.github.io/deepseek-harness-acp/#install) · [Stable v0.0.104](https://github.com/ExtraHighEffort-Labs/deepseek-harness-acp/releases/tag/v0.0.104)
 
 ## [ZCode ACP](https://github.com/ExtraHighEffort-Labs/zcode-acp)
 
