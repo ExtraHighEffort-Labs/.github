@@ -3,11 +3,12 @@
 </p>
 
 <p align="center">
-  <strong>Four tools. One extremely hardworking little computer.</strong><br>
-  Pick the tools you want and copy one setup prompt for your coding agent. Each tool installs separately.
+  <strong>One coding workspace. Four tools. One hardworking little computer.</strong><br>
+  Try codeQomposer for Windows or pick your own tools from EffortKit. Each installs separately.
 </p>
 
 <p align="center">
+  <a href="https://extrahigheffort-labs.github.io/codeqomposer/"><strong>Try codeQomposer</strong></a> ·
   <a href="https://extrahigheffort-labs.github.io/effortkit/#choose"><strong>Build your EffortKit</strong></a> ·
   <a href="https://extrahigheffort-labs.github.io/">Labs website</a>
 </p>
@@ -16,6 +17,16 @@
   <a href="https://x.com/ExtraHighEffort" title="ExtraHighEffort on X"><img src="https://extrahigheffort-labs.github.io/x.svg" width="36" height="36" alt="ExtraHighEffort on X"></a>&nbsp;&nbsp;
   <a href="https://www.instagram.com/extrahigheffort/" title="ExtraHighEffort on Instagram"><img src="https://extrahigheffort-labs.github.io/instagram.svg" width="36" height="36" alt="ExtraHighEffort on Instagram"></a>
 </p>
+
+## [codeQomposer](https://extrahigheffort-labs.github.io/codeqomposer/) · 0.0.034b public beta
+
+**Three chats. One needs you.** You're building a ticket page, sorting a playlist and fixing a timer. One agent has a question. Open **Needs you** to find it across projects, answer it, review the diff and settle the chat.
+
+[Try the interactive demo](https://extrahigheffort-labs.github.io/codeqomposer/#demo) · [Windows x64 beta](https://github.com/ExtraHighEffort-Labs/codeQomposer/releases/tag/v0.0.34-myharness-b) · [Setlist practice project](https://extrahigheffort-labs.github.io/codeqomposer/#start) · [Source](https://github.com/ExtraHighEffort-Labs/codeQomposer)
+
+The Windows installer is unsigned. [Check the SHA-256](https://extrahigheffort-labs.github.io/codeqomposer/#beta) before running it. Bring your own agent account. Provider fees and limits apply.
+
+codeQomposer is an independent, unofficial fork of [T3 Code](https://github.com/pingdotgg/t3code). It installs separately from EffortKit.
 
 ## [myBurnRate](https://github.com/ExtraHighEffort-Labs/myBurnRate)
 
