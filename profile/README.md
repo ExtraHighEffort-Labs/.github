@@ -43,9 +43,11 @@
 
 ## [ZCode ACP](https://github.com/ExtraHighEffort-Labs/zcode-acp)
 
-**Turn your Z.ai Coding Plan into a coding team.** Use your ZCode Desktop login in T3 Code without an extra API key. Set request budgets and pause runaway agents. Choose separate Git worktrees, enable automatic checks and recover interrupted work with checkpoints.
+**Turn your Z.ai Individual Coding Plan into a coding team.** Set request budgets and pause runaway agents in T3 Code. Use a verified ZCode build to run workers in separate Git worktrees, check edits and recover from checkpoints.
 
-[Try a request budget](https://extrahigheffort-labs.github.io/zcode-acp/#demo) · [Setup](https://extrahigheffort-labs.github.io/zcode-acp/#install) · [Latest release](https://github.com/ExtraHighEffort-Labs/zcode-acp/releases/latest)
+**[New in v0.1.4](https://extrahigheffort-labs.github.io/zcode-acp/#compatibility)** · Windows x64 Setup can use ZCode Desktop’s built-in runtime. ZCode starts loading when you open a conversation. A saved copy of the verified 4.2.0 runtime can keep advanced controls working after a Desktop update.
+
+[Try a request budget](https://extrahigheffort-labs.github.io/zcode-acp/#demo) · [Setup](https://extrahigheffort-labs.github.io/zcode-acp/#install) · [Stable v0.1.4](https://github.com/ExtraHighEffort-Labs/zcode-acp/releases/tag/v0.1.4)
 
 ## Contributing
 
