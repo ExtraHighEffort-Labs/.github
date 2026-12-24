@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="https://extrahigheffort-labs.github.io/labs.svg" width="68" height="68" alt="">
+  <a href="https://extrahigheffort-labs.github.io/effortkit/"><img src="https://extrahigheffort-labs.github.io/effortkit/social-preview.png" width="100%" alt="ExtraHighEffort Labs — Effort with his stopwatch, headset, yellow sneakers, cables and calculator"></a>
 </p>
 
-<h1 align="center">ExtraHighEffort Labs</h1>
-
-<p align="center">Open-source tools for developers who work with AI coding agents.</p>
+<p align="center">
+  <strong>Four tools. One extremely hardworking little computer.</strong><br>
+  Pick the tools you want and copy one setup prompt for your coding agent. Each tool installs separately.
+</p>
 
 <p align="center">
-  <a href="https://extrahigheffort-labs.github.io/">Website</a> ·
-  <a href="https://extrahigheffort-labs.github.io/myburnrate/">myBurnRate</a> ·
-  <a href="https://github.com/ExtraHighEffort-Labs/deepseek-harness-acp">DeepSeek Harness ACP</a>
+  <a href="https://extrahigheffort-labs.github.io/effortkit/#choose"><strong>Build your EffortKit</strong></a> ·
+  <a href="https://extrahigheffort-labs.github.io/">Labs website</a>
 </p>
 
 <p align="center">
@@ -17,17 +17,29 @@
   <a href="https://www.instagram.com/extrahigheffort/" title="ExtraHighEffort on Instagram"><img src="https://extrahigheffort-labs.github.io/instagram.svg" width="36" height="36" alt="ExtraHighEffort on Instagram"></a>
 </p>
 
-## myBurnRate
+## [myBurnRate](https://github.com/ExtraHighEffort-Labs/myBurnRate)
 
-See how long a coding plan will last and what each project would cost at API rates. The desktop app reads usage records on your computer and keeps subscription fees separate from estimates.
+**Is your AI plan worth it?** Compare a &#36;200 subscription with the estimated cost of the same usage at public API rates, whether that’s &#36;500 or &#36;5,000. Track usage across computers, forecast limits and find a backup tool to cover the gap until reset.
 
-[Download myBurnRate](https://github.com/ExtraHighEffort-Labs/myBurnRate/releases/latest) · [Supported tools](https://github.com/ExtraHighEffort-Labs/myBurnRate#supported-tools) · [Source](https://github.com/ExtraHighEffort-Labs/myBurnRate)
+[Try the forecast](https://extrahigheffort-labs.github.io/myburnrate/#forecast) · [Setup](https://extrahigheffort-labs.github.io/myburnrate/#install) · [Latest release](https://github.com/ExtraHighEffort-Labs/myBurnRate/releases/latest)
 
-## DeepSeek Harness ACP
+## [CostWire](https://github.com/ExtraHighEffort-Labs/costwire)
 
-Connect DeepSeek Harness to T3 Code or another Agent Client Protocol client. Review a plan, coordinate tasks on a shared board and pick up a previous session.
+**Which apps pay for themselves?** Split AI bills, hosting and subscriptions across products. Compare revenue with fees and tracked costs to see each app’s margin and break-even point. CostWire is free, open source and runs on your computer without changes to your app.
 
-[Installation and setup](https://github.com/ExtraHighEffort-Labs/deepseek-harness-acp#readme) · [Releases](https://github.com/ExtraHighEffort-Labs/deepseek-harness-acp/releases)
+[Explore sample margins](https://extrahigheffort-labs.github.io/costwire/demo/revenue/) · [Setup](https://extrahigheffort-labs.github.io/costwire/#install) · [Latest release](https://github.com/ExtraHighEffort-Labs/costwire/releases/latest)
+
+## [DeepSeek Harness ACP](https://github.com/ExtraHighEffort-Labs/deepseek-harness-acp)
+
+**Run native DeepSeek agents in T3 Code.** Assign tasks to teammates in parallel, review plans and diffs, approve or stop commands, and resume saved sessions. The adapter supports the ACP v2 preview and includes account billing safeguards.
+
+[Try a code review](https://extrahigheffort-labs.github.io/deepseek-harness-acp/#demo) · [Setup](https://extrahigheffort-labs.github.io/deepseek-harness-acp/#install) · [Latest release](https://github.com/ExtraHighEffort-Labs/deepseek-harness-acp/releases/latest)
+
+## [ZCode ACP](https://github.com/ExtraHighEffort-Labs/zcode-acp)
+
+**Turn your Z.ai Coding Plan into a coding team.** Use your ZCode Desktop login in T3 Code without an extra API key. Set request budgets and pause runaway agents. Choose separate Git worktrees, enable automatic checks and recover interrupted work with checkpoints.
+
+[Try a request budget](https://extrahigheffort-labs.github.io/zcode-acp/#demo) · [Setup](https://extrahigheffort-labs.github.io/zcode-acp/#install) · [Latest release](https://github.com/ExtraHighEffort-Labs/zcode-acp/releases/latest)
 
 ## Contributing
 
