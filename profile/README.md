@@ -20,11 +20,13 @@
   <a href="https://www.instagram.com/extrahigheffort/" title="ExtraHighEffort on Instagram"><img src="https://extrahigheffort-labs.github.io/instagram.svg" width="36" height="36" alt="ExtraHighEffort on Instagram"></a>
 </p>
 
-## [codeQomposer](https://extrahigheffort-labs.github.io/codeqomposer/) · 0.0.034b public beta
+## [codeQomposer](https://extrahigheffort-labs.github.io/codeqomposer/) · 0.0.034c public beta
 
 **Five agents. As easy as one.** Open **Needs you** to find questions across all your projects. Reply, review the diff and preview the result beside the chat while your other agents keep working.
 
-[Try the interactive demo](https://extrahigheffort-labs.github.io/codeqomposer/#demo) · [Windows x64 beta](https://github.com/ExtraHighEffort-Labs/codeQomposer/releases/tag/v0.0.34-myharness-b) · [Setlist practice project](https://extrahigheffort-labs.github.io/codeqomposer/#start) · [Source](https://github.com/ExtraHighEffort-Labs/codeQomposer)
+**New in 0.0.034c** · Set up DeepSeek Harness or ZCode from the Welcome screen. Sign in, choose your permissions and start a chat. For parallel tasks, choose **New worktree** to keep edits in separate folders. [Setup and account details](https://extrahigheffort-labs.github.io/codeqomposer/#providers)
+
+[Try the interactive demo](https://extrahigheffort-labs.github.io/codeqomposer/#demo) · [Windows x64 beta](https://github.com/ExtraHighEffort-Labs/codeQomposer/releases/tag/v0.0.34-myharness-c) · [Setlist practice project](https://extrahigheffort-labs.github.io/codeqomposer/#start) · [Source](https://github.com/ExtraHighEffort-Labs/codeQomposer)
 
 The Windows installer is unsigned. [Check the SHA-256](https://extrahigheffort-labs.github.io/codeqomposer/#beta) before running it. Bring your own agent account. Provider fees and limits apply.
 
