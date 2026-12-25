@@ -1,10 +1,12 @@
 <p align="center">
-  <a href="https://extrahigheffort-labs.github.io/effortkit/"><img src="https://extrahigheffort-labs.github.io/effortkit/social-preview.png" width="100%" alt="ExtraHighEffort Labs — Effort with his stopwatch, headset, yellow sneakers, cables and calculator"></a>
+  <a href="https://extrahigheffort-labs.github.io/"><img src="https://extrahigheffort-labs.github.io/effortkit/social-preview.png" width="100%" alt="ExtraHighEffort Labs — Effort with his stopwatch, headset, yellow sneakers, cables and calculator"></a>
 </p>
 
+<h2 align="center">ExtraHighEffort Labs. <em>Effortless development.</em></h2>
+
 <p align="center">
-  <strong>One coding workspace. Four tools. One hardworking little computer.</strong><br>
-  Try codeQomposer for Windows or pick your own tools from EffortKit. Each installs separately.
+  Ship faster with your agents, code reviews and previews in one window.<br>
+  See what your AI plan is worth and what each app costs to run.
 </p>
 
 <p align="center">
@@ -20,15 +22,19 @@
 
 ## [codeQomposer](https://extrahigheffort-labs.github.io/codeqomposer/) · 0.0.034b public beta
 
-**Three chats. One needs you.** You're building a ticket page, sorting a playlist and fixing a timer. One agent has a question. Open **Needs you** to find it across projects, answer it, review the diff and settle the chat.
+**Five agents. As easy as one.** Open **Needs you** to find questions across all your projects. Reply, review the diff and preview the result beside the chat while your other agents keep working.
 
 [Try the interactive demo](https://extrahigheffort-labs.github.io/codeqomposer/#demo) · [Windows x64 beta](https://github.com/ExtraHighEffort-Labs/codeQomposer/releases/tag/v0.0.34-myharness-b) · [Setlist practice project](https://extrahigheffort-labs.github.io/codeqomposer/#start) · [Source](https://github.com/ExtraHighEffort-Labs/codeQomposer)
 
 The Windows installer is unsigned. [Check the SHA-256](https://extrahigheffort-labs.github.io/codeqomposer/#beta) before running it. Bring your own agent account. Provider fees and limits apply.
 
-codeQomposer is an independent, unofficial fork of [T3 Code](https://github.com/pingdotgg/t3code). It installs separately from EffortKit.
+codeQomposer is an independent, unofficial fork of [T3 Code](https://github.com/pingdotgg/t3code).
 
-## [myBurnRate](https://github.com/ExtraHighEffort-Labs/myBurnRate)
+## [EffortKit](https://extrahigheffort-labs.github.io/effortkit/)
+
+[Pick the tools you need](https://extrahigheffort-labs.github.io/effortkit/#choose) and copy one setup prompt for your coding agent. Each tool installs separately and works independently of codeQomposer.
+
+### [myBurnRate](https://github.com/ExtraHighEffort-Labs/myBurnRate)
 
 **Is your AI plan worth it?** Compare a &#36;200 subscription with the estimated cost of the same usage at public API rates, whether that’s &#36;500 or &#36;5,000. Track usage across computers, forecast limits and find a backup tool to cover the gap until reset.
 
@@ -36,7 +42,7 @@ codeQomposer is an independent, unofficial fork of [T3 Code](https://github.com/
 
 [Try the forecast](https://extrahigheffort-labs.github.io/myburnrate/#forecast) · [Setup](https://extrahigheffort-labs.github.io/myburnrate/#install) · [Stable v0.6.44](https://github.com/ExtraHighEffort-Labs/myBurnRate/releases/tag/v0.6.44)
 
-## [CostWire](https://github.com/ExtraHighEffort-Labs/costwire)
+### [CostWire](https://github.com/ExtraHighEffort-Labs/costwire)
 
 **Which apps pay for themselves?** Split AI bills, hosting and subscriptions across products. Compare revenue with fees and tracked costs to see each app’s margin and break-even point. CostWire is free, open source and runs on your computer without changes to your app.
 
@@ -44,7 +50,7 @@ codeQomposer is an independent, unofficial fork of [T3 Code](https://github.com/
 
 [Explore sample margins](https://extrahigheffort-labs.github.io/costwire/demo/revenue/) · [Setup](https://extrahigheffort-labs.github.io/costwire/#install) · [Stable v0.1.110](https://github.com/ExtraHighEffort-Labs/costwire/releases/tag/v0.1.110)
 
-## [DeepSeek Harness ACP](https://github.com/ExtraHighEffort-Labs/deepseek-harness-acp)
+### [DeepSeek Harness ACP](https://github.com/ExtraHighEffort-Labs/deepseek-harness-acp)
 
 **Run native DeepSeek agents in T3 Code.** Assign tasks to teammates in parallel, review plans and diffs, approve or stop commands, and resume saved sessions. The adapter supports the ACP v2 preview and includes account billing safeguards.
 
@@ -52,7 +58,7 @@ codeQomposer is an independent, unofficial fork of [T3 Code](https://github.com/
 
 [Try a code review](https://extrahigheffort-labs.github.io/deepseek-harness-acp/#demo) · [Setup](https://extrahigheffort-labs.github.io/deepseek-harness-acp/#install) · [Stable v0.0.104](https://github.com/ExtraHighEffort-Labs/deepseek-harness-acp/releases/tag/v0.0.104)
 
-## [ZCode ACP](https://github.com/ExtraHighEffort-Labs/zcode-acp)
+### [ZCode ACP](https://github.com/ExtraHighEffort-Labs/zcode-acp)
 
 **Turn your Z.ai Individual Coding Plan into a coding team.** Set request budgets and pause runaway agents in T3 Code. Use a verified ZCode build to run workers in separate Git worktrees, check edits and recover from checkpoints.
 
