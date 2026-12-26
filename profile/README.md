@@ -1,12 +1,12 @@
 <p align="center">
-  <a href="https://extrahigheffort-labs.github.io/"><img src="https://extrahigheffort-labs.github.io/effortkit/social-preview.png" width="100%" alt="ExtraHighEffort Labs — Effort with his stopwatch, headset, yellow sneakers, cables and calculator"></a>
+  <a href="https://extrahigheffort-labs.github.io/"><img src="https://extrahigheffort-labs.github.io/effortkit/social-preview.png?v=4f20aa41fa48" width="100%" alt="ExtraHighEffort Labs — Six Efforts at one workbench, timing, typing, conducting, connecting, calculating and checking a chart"></a>
 </p>
 
 <h2 align="center">ExtraHighEffort Labs. <em>Effortless development.</em></h2>
 
 <p align="center">
   Ship faster with your agents, code reviews and previews in one window.<br>
-  See what your AI plan is worth and what each app costs to run.
+  See what your AI plan is worth, what each app costs and how your sites perform.
 </p>
 
 <p align="center">
@@ -67,6 +67,12 @@ codeQomposer is an independent, unofficial fork of [T3 Code](https://github.com/
 **[New in v0.1.4](https://extrahigheffort-labs.github.io/zcode-acp/#compatibility)** · Windows x64 Setup can use ZCode Desktop’s built-in runtime. ZCode starts loading when you open a conversation. A saved copy of the verified 4.2.0 runtime can keep advanced controls working after a Desktop update.
 
 [Try a request budget](https://extrahigheffort-labs.github.io/zcode-acp/#demo) · [Setup](https://extrahigheffort-labs.github.io/zcode-acp/#install) · [Stable v0.1.4](https://github.com/ExtraHighEffort-Labs/zcode-acp/releases/tag/v0.1.4)
+
+### [web/stats](https://github.com/ExtraHighEffort-Labs/Web-Stats)
+
+**Traffic spiked. Did signups follow?** Compare visits, conversions and errors around a release across websites you host. Import a completed CostWire report to estimate operating cost per converted visit.
+
+[Try a launch-day example](https://extrahigheffort-labs.github.io/web-stats/#demo) · [Setup](https://extrahigheffort-labs.github.io/web-stats/#install) · [v0.1.1](https://github.com/ExtraHighEffort-Labs/Web-Stats/releases/tag/v0.1.1)
 
 ## Contributing
 
