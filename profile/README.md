@@ -1,16 +1,17 @@
 <p align="center">
-  <a href="https://extrahigheffort-labs.github.io/"><img src="https://extrahigheffort-labs.github.io/effortkit/social-preview.png?v=4f20aa41fa48" width="100%" alt="ExtraHighEffort Labs — Six Efforts at one workbench, timing, typing, conducting, connecting, calculating and checking a chart"></a>
+  <a href="https://extrahigheffort-labs.github.io/"><img src="https://extrahigheffort-labs.github.io/effortkit/social-preview.png?v=59d40d6c70a7" width="100%" alt="ExtraHighEffort Labs — Seven Efforts at one workbench, timing, typing, conducting, connecting, calculating, checking a chart and directing a video"></a>
 </p>
 
 <h2 align="center">ExtraHighEffort Labs. <em>Effortless development.</em></h2>
 
 <p align="center">
   Ship faster with your agents, code reviews and previews in one window.<br>
-  See what your AI plan is worth, what each app costs and how your sites perform.
+  Track what your apps cost, see how your sites perform and turn a recording into a launch video.
 </p>
 
 <p align="center">
   <a href="https://extrahigheffort-labs.github.io/codeqomposer/"><strong>Try codeQomposer</strong></a> ·
+  <a href="https://extrahigheffort-labs.github.io/renderhaus/"><strong>Make a video with RenderHaus</strong></a> ·
   <a href="https://extrahigheffort-labs.github.io/effortkit/#choose"><strong>Build your EffortKit</strong></a> ·
   <a href="https://extrahigheffort-labs.github.io/">Labs website</a>
 </p>
@@ -73,6 +74,14 @@ codeQomposer is an independent, unofficial fork of [T3 Code](https://github.com/
 **Traffic spiked. Did signups follow?** Build campaign links and measure signups, release downloads and server errors across the sites you host. Import a completed CostWire report to estimate operating cost per converted visit.
 
 [Try a launch-day example](https://extrahigheffort-labs.github.io/web-stats/#demo) · [Setup](https://extrahigheffort-labs.github.io/web-stats/#install) · [v0.2.0](https://github.com/ExtraHighEffort-Labs/Web-Stats/releases/tag/v0.2.0)
+
+### [RenderHaus](https://github.com/ExtraHighEffort-Labs/RenderHaus) · 1.2.0a public beta
+
+**You built it. Now show it off.** Give your coding agent a screen recording. Open the cut in your browser to move a zoom, fix a caption or swap a shot. Export wide and vertical videos at up to 60 fps from the same project.
+
+Free and self-hosted with Node.js 24 and FFmpeg. The filmmaking suite and 58 MCP tools are included. Optional AI providers can charge for generation.
+
+[Watch both cuts](https://extrahigheffort-labs.github.io/renderhaus/#demo) · [Setup](https://extrahigheffort-labs.github.io/renderhaus/#install) · [Download source ZIP](https://github.com/ExtraHighEffort-Labs/RenderHaus/releases/download/v1.2.0a/RenderHaus-1.2.0a.zip) · [Checksums](https://github.com/ExtraHighEffort-Labs/RenderHaus/releases/download/v1.2.0a/SHA256SUMS.txt) · [Beta notes](https://github.com/ExtraHighEffort-Labs/RenderHaus/releases/tag/v1.2.0a)
 
 ## Contributing
 
