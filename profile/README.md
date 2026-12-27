@@ -40,9 +40,9 @@ codeQomposer is an independent, unofficial fork of [T3 Code](https://github.com/
 
 **Is your AI plan worth it?** Compare a &#36;200 subscription with the estimated cost of the same usage at public API rates, whether that’s &#36;500 or &#36;5,000. Track usage across computers, forecast limits and find a backup tool to cover the gap until reset.
 
-**[What changed this month?](https://extrahigheffort-labs.github.io/myburnrate/#changes)** On Windows, spot gaps in a total, separate usage changes from rate changes, set monthly project targets and try another plan price against the same usage.
+**[Can I run three agents for 30 minutes?](https://extrahigheffort-labs.github.io/myburnrate/#workload)** The Windows workload planner previews how much allowance a run could use. Compare the estimate with recorded usage, check peak hours and see when each plan resets.
 
-[Try the forecast](https://extrahigheffort-labs.github.io/myburnrate/#forecast) · [Setup](https://extrahigheffort-labs.github.io/myburnrate/#install) · [Stable v0.6.44](https://github.com/ExtraHighEffort-Labs/myBurnRate/releases/tag/v0.6.44)
+[Try the forecast](https://extrahigheffort-labs.github.io/myburnrate/#forecast) · [Setup](https://extrahigheffort-labs.github.io/myburnrate/#install) · [Stable v0.6.45](https://github.com/ExtraHighEffort-Labs/myBurnRate/releases/tag/v0.6.45)
 
 ### [CostWire](https://github.com/ExtraHighEffort-Labs/costwire)
 
