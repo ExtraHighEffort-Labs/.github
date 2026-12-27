@@ -20,13 +20,13 @@
   <a href="https://www.instagram.com/extrahigheffort/" title="ExtraHighEffort on Instagram"><img src="https://extrahigheffort-labs.github.io/instagram.svg" width="36" height="36" alt="ExtraHighEffort on Instagram"></a>
 </p>
 
-## [codeQomposer](https://extrahigheffort-labs.github.io/codeqomposer/) · 0.0.034c public beta
+## [codeQomposer](https://extrahigheffort-labs.github.io/codeqomposer/) · 0.1.0 public beta
 
 **Five agents. As easy as one.** Open **Needs you** to find questions across all your projects. Reply, review the diff and preview the result beside the chat while your other agents keep working.
 
-**New in 0.0.034c** · Set up DeepSeek Harness or ZCode from the Welcome screen. Sign in, choose your permissions and start a chat. For parallel tasks, choose **New worktree** to keep edits in separate folders. [Setup and account details](https://extrahigheffort-labs.github.io/codeqomposer/#providers)
+**New in 0.1.0** · Install this Windows beta manually once to get signed updates in the app. Back up both old profile folders first and keep `.myharness-preview` on disk. [Upgrade guide](https://github.com/ExtraHighEffort-Labs/codeQomposer/blob/v0.1.0/docs/user/install.md)
 
-[Try the interactive demo](https://extrahigheffort-labs.github.io/codeqomposer/#demo) · [Windows x64 beta](https://github.com/ExtraHighEffort-Labs/codeQomposer/releases/tag/v0.0.34-myharness-c) · [Setlist practice project](https://extrahigheffort-labs.github.io/codeqomposer/#start) · [Source](https://github.com/ExtraHighEffort-Labs/codeQomposer)
+[Try the interactive demo](https://extrahigheffort-labs.github.io/codeqomposer/#demo) · [Windows x64 beta](https://github.com/ExtraHighEffort-Labs/codeQomposer/releases/tag/v0.1.0) · [Setlist practice project](https://extrahigheffort-labs.github.io/codeqomposer/#start) · [Source](https://github.com/ExtraHighEffort-Labs/codeQomposer)
 
 The Windows installer is unsigned. [Check the SHA-256](https://extrahigheffort-labs.github.io/codeqomposer/#beta) before running it. Bring your own agent account. Provider fees and limits apply.
 
@@ -56,9 +56,9 @@ codeQomposer is an independent, unofficial fork of [T3 Code](https://github.com/
 
 **Run native DeepSeek agents in T3 Code.** Assign tasks to teammates in parallel, review plans and diffs, approve or stop commands, and resume saved sessions. The adapter supports the ACP v2 preview and includes account billing safeguards.
 
-**New in [v0.0.104](https://extrahigheffort-labs.github.io/deepseek-harness-acp/#interactive)** · Steer a running task, branch a completed exchange and inspect token usage per turn in compatible ACP v2 clients.
+**New in [v0.0.105](https://extrahigheffort-labs.github.io/deepseek-harness-acp/#interactive)** · Search past conversations, recover tool results after restarts and follow teammate activity in compatible ACP v2 clients. Back up your Harness home before trying Harness 0.4.0-rc.1.
 
-[Try a code review](https://extrahigheffort-labs.github.io/deepseek-harness-acp/#demo) · [Setup](https://extrahigheffort-labs.github.io/deepseek-harness-acp/#install) · [Stable v0.0.104](https://github.com/ExtraHighEffort-Labs/deepseek-harness-acp/releases/tag/v0.0.104)
+[Try a code review](https://extrahigheffort-labs.github.io/deepseek-harness-acp/#demo) · [Setup](https://extrahigheffort-labs.github.io/deepseek-harness-acp/#install) · [Stable v0.0.105](https://github.com/ExtraHighEffort-Labs/deepseek-harness-acp/releases/tag/v0.0.105)
 
 ### [ZCode ACP](https://github.com/ExtraHighEffort-Labs/zcode-acp)
 
@@ -70,9 +70,9 @@ codeQomposer is an independent, unofficial fork of [T3 Code](https://github.com/
 
 ### [web/stats](https://github.com/ExtraHighEffort-Labs/Web-Stats)
 
-**Traffic spiked. Did signups follow?** Compare visits, conversions and errors around a release across websites you host. Import a completed CostWire report to estimate operating cost per converted visit.
+**Traffic spiked. Did signups follow?** Build campaign links and measure signups, release downloads and server errors across the sites you host. Import a completed CostWire report to estimate operating cost per converted visit.
 
-[Try a launch-day example](https://extrahigheffort-labs.github.io/web-stats/#demo) · [Setup](https://extrahigheffort-labs.github.io/web-stats/#install) · [v0.1.1](https://github.com/ExtraHighEffort-Labs/Web-Stats/releases/tag/v0.1.1)
+[Try a launch-day example](https://extrahigheffort-labs.github.io/web-stats/#demo) · [Setup](https://extrahigheffort-labs.github.io/web-stats/#install) · [v0.2.0](https://github.com/ExtraHighEffort-Labs/Web-Stats/releases/tag/v0.2.0)
 
 ## Contributing
 
