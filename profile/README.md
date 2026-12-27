@@ -46,11 +46,11 @@ codeQomposer is an independent, unofficial fork of [T3 Code](https://github.com/
 
 ### [CostWire](https://github.com/ExtraHighEffort-Labs/costwire)
 
-**Which apps pay for themselves?** Split AI bills, hosting and subscriptions across products. Compare revenue with fees and tracked costs to see each app’s margin and break-even point. CostWire is free, open source and runs on your computer without changes to your app.
+**Which apps pay for themselves?** Follow project sales through payment fees, AI bills and hosting costs in Money flow. Trace a spending spike to the project, model or key behind it. CostWire is free, open source and runs on your computer.
 
-**[What made the bill jump?](https://extrahigheffort-labs.github.io/costwire/demo/alerts/8/)** Trace a spike to the project, model or key behind it. Compare periods and see whether usage or prices changed when a provider reports both.
+**[What if I charged $15 instead of $12?](https://extrahigheffort-labs.github.io/costwire/demo/simulate/)** Compare a price change over the first month and year, see when you’d break even, then discard the preview. Your recorded sales stay untouched.
 
-[Explore sample margins](https://extrahigheffort-labs.github.io/costwire/demo/revenue/) · [Setup](https://extrahigheffort-labs.github.io/costwire/#install) · [Stable v0.1.110](https://github.com/ExtraHighEffort-Labs/costwire/releases/tag/v0.1.110)
+[Explore sample margins](https://extrahigheffort-labs.github.io/costwire/demo/revenue/) · [Setup](https://extrahigheffort-labs.github.io/costwire/#install) · [Stable v0.1.12](https://github.com/ExtraHighEffort-Labs/costwire/releases/tag/v0.1.12)
 
 ### [DeepSeek Harness ACP](https://github.com/ExtraHighEffort-Labs/deepseek-harness-acp)
 
