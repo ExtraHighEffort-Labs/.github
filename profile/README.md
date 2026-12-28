@@ -21,13 +21,15 @@
   <a href="https://www.instagram.com/extrahigheffort/" title="ExtraHighEffort on Instagram"><img src="https://extrahigheffort-labs.github.io/instagram.svg" width="36" height="36" alt="ExtraHighEffort on Instagram"></a>
 </p>
 
-## [codeQomposer](https://extrahigheffort-labs.github.io/codeqomposer/) · 0.1.0 public beta
+## [codeQomposer](https://extrahigheffort-labs.github.io/codeqomposer/) · 0.1.1 public beta
 
 **Five agents. As easy as one.** Open **Needs you** to find questions across all your projects. Reply, review the diff and preview the result beside the chat while your other agents keep working.
 
-**New in 0.1.0** · Install this Windows beta manually once to get signed updates in the app. Back up both old profile folders first and keep `.myharness-preview` on disk. [Upgrade guide](https://github.com/ExtraHighEffort-Labs/codeQomposer/blob/v0.1.0/docs/user/install.md)
+**New in 0.1.1** · Give each project an [Agent Team](https://github.com/ExtraHighEffort-Labs/codeQomposer/blob/v0.1.1/docs/user/knowledge-and-tickets.md#give-a-project-its-own-team). Review a handoff before you send it. If the plan changes, [revise the Swarm spec](https://github.com/ExtraHighEffort-Labs/codeQomposer/blob/v0.1.1/docs/user/knowledge-and-tickets.md#change-a-task-or-the-spec) and keep the verified results that still apply.
 
-[Try the interactive demo](https://extrahigheffort-labs.github.io/codeqomposer/#demo) · [Windows x64 beta](https://github.com/ExtraHighEffort-Labs/codeQomposer/releases/tag/v0.1.0) · [Setlist practice project](https://extrahigheffort-labs.github.io/codeqomposer/#start) · [Source](https://github.com/ExtraHighEffort-Labs/codeQomposer)
+**Upgrading from 0.1.0?** Check [Settings → General → Updates](https://github.com/ExtraHighEffort-Labs/codeQomposer/blob/v0.1.1/docs/user/updating.md). For older betas, [back up both profile folders](https://github.com/ExtraHighEffort-Labs/codeQomposer/blob/v0.1.1/docs/user/install.md#upgrade-from-an-earlier-build) and keep `.myharness-preview` on disk.
+
+[Try the interactive demo](https://extrahigheffort-labs.github.io/codeqomposer/#demo) · [Windows x64 beta](https://github.com/ExtraHighEffort-Labs/codeQomposer/releases/tag/v0.1.1) · [Setlist practice project](https://extrahigheffort-labs.github.io/codeqomposer/#start) · [Source](https://github.com/ExtraHighEffort-Labs/codeQomposer)
 
 The Windows installer is unsigned. [Check the SHA-256](https://extrahigheffort-labs.github.io/codeqomposer/#beta) before running it. Bring your own agent account. Provider fees and limits apply.
 
