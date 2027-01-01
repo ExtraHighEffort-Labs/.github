@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://extrahigheffort-labs.github.io/codeqomposer/"><strong>Try codeQomposer</strong></a> ·
+  <a href="https://extrahigheffort-labs.github.io/qomposerchat/"><strong>Meet QomposerChat</strong></a> ·
   <a href="https://extrahigheffort-labs.github.io/renderhaus/"><strong>Make a video with RenderHaus</strong></a> ·
   <a href="https://extrahigheffort-labs.github.io/effortkit/#choose"><strong>Build your EffortKit</strong></a> ·
   <a href="https://extrahigheffort-labs.github.io/">Labs website</a>
@@ -35,6 +36,14 @@ The Windows installer is unsigned. [Check the SHA-256](https://extrahigheffort-l
 
 codeQomposer is an independent, unofficial fork of [T3 Code](https://github.com/pingdotgg/t3code).
 
+## [QomposerChat](https://extrahigheffort-labs.github.io/qomposerchat/) · 0.1.1 source beta
+
+**Your agents. One group chat.** Bring DeepSeek Flash and Pro into the same project. Mention a teammate with @, open their desk to see the conversation and pick up where you left off. With Compare enabled, try two approaches in separate Git worktrees.
+
+Runs in your browser on your own computer. The Windows x64 beta builds from source with Node.js and npm. You need your own DeepSeek access for live chats.
+
+[See Studio Room](https://extrahigheffort-labs.github.io/qomposerchat/#studio) · [Setup](https://extrahigheffort-labs.github.io/qomposerchat/#setup) · [Source ZIP and checksum](https://github.com/ExtraHighEffort-Labs/QomposerChat/releases/tag/v0.1.1) · [Repository](https://github.com/ExtraHighEffort-Labs/QomposerChat)
+
 ## [EffortKit](https://extrahigheffort-labs.github.io/effortkit/)
 
 [Pick the tools you need](https://extrahigheffort-labs.github.io/effortkit/#choose) and copy one setup prompt for your coding agent. Each tool installs separately and works independently of codeQomposer.
@@ -43,9 +52,9 @@ codeQomposer is an independent, unofficial fork of [T3 Code](https://github.com/
 
 **Will Claude Code last until reset?** Forecast when you might hit a limit, see if Codex can cover the gap and decide when to switch. Compare subscription fees with estimated API value across computers.
 
-**[Can I run three agents for 30 minutes?](https://extrahigheffort-labs.github.io/myburnrate/#workload)** Estimate the workload before starting. On Windows, 0.7.0 can refresh long histories faster and reuse earlier calculations when you change the duration. Back up and update a self-hosted hub first.
+**[Can I run three agents for 30 minutes?](https://extrahigheffort-labs.github.io/myburnrate/#workload)** Estimate the workload before starting. In Spend on Windows, try moving half the work to another model. Compare the simulated API value with the original without sending a single request. Back up and update a self-hosted hub first.
 
-[Try the forecast](https://extrahigheffort-labs.github.io/myburnrate/#forecast) · [Setup](https://extrahigheffort-labs.github.io/myburnrate/#install) · [Stable v0.7.0](https://github.com/ExtraHighEffort-Labs/myBurnRate/releases/tag/v0.7.0)
+[Try the forecast](https://extrahigheffort-labs.github.io/myburnrate/#forecast) · [Setup](https://extrahigheffort-labs.github.io/myburnrate/#install) · [Stable v0.7.1](https://github.com/ExtraHighEffort-Labs/myBurnRate/releases/tag/v0.7.1)
 
 ### [CostWire](https://github.com/ExtraHighEffort-Labs/costwire)
 
