@@ -18,31 +18,31 @@
 </p>
 
 <p align="center">
-  <a href="https://x.com/ExtraHighEffort" title="ExtraHighEffort on X"><img src="https://extrahigheffort-labs.github.io/x.svg" width="36" height="36" alt="ExtraHighEffort on X"></a>&nbsp;&nbsp;
+  <a href="https://x.com/kamoldotdev" title="Kamol Nazarov on X"><img src="https://extrahigheffort-labs.github.io/x.svg" width="36" height="36" alt="Kamol Nazarov on X"></a>&nbsp;&nbsp;
   <a href="https://www.instagram.com/extrahigheffort/" title="ExtraHighEffort on Instagram"><img src="https://extrahigheffort-labs.github.io/instagram.svg" width="36" height="36" alt="ExtraHighEffort on Instagram"></a>
 </p>
 
-## [codeQomposer](https://extrahigheffort-labs.github.io/codeqomposer/) · 0.2.1 public beta
+## [codeQomposer](https://extrahigheffort-labs.github.io/codeqomposer/) · 0.2.3 public beta
 
-**Five agents. As easy as one.** Open [Studio Room](https://github.com/ExtraHighEffort-Labs/codeQomposer/blob/v0.2.1/docs/user/knowledge-and-tickets.md#talk-to-the-team-in-studio-room) to talk to the group or mention one teammate. Each role has its own conversation and editable memory. Review a proposed handoff before sending it.
+**Five agents. As easy as one.** Open [Studio Room](https://github.com/ExtraHighEffort-Labs/codeQomposer/blob/v0.2.3/docs/user/knowledge-and-tickets.md#talk-to-the-team-in-studio-room) to talk to the group or mention one teammate. Each role has its own conversation and editable memory. Review a proposed handoff before sending it.
 
-**New in 0.2.1** · Hand a [saved design](https://github.com/ExtraHighEffort-Labs/codeQomposer/blob/v0.2.1/docs/user/knowledge-and-tickets.md#find-saved-designs) to a developer while you refine the original. Merge eligible worktree changes, verify the result and start the [next Swarm](https://github.com/ExtraHighEffort-Labs/codeQomposer/blob/v0.2.1/docs/user/knowledge-and-tickets.md#split-work-with-swarm) in the same chat.
+**New in 0.2.3** · Share a screenshot in Team Chat, revise a handoff in place and [check in from your phone](https://github.com/ExtraHighEffort-Labs/codeQomposer/blob/prod/docs/user/remote-access.md#install-the-web-app-on-your-phone). Find projects, Needs you and PRs & Issues in one sidebar.
 
-**Before upgrading**, quit the app and [back up both data folders](https://github.com/ExtraHighEffort-Labs/codeQomposer/blob/prod/docs/user/install.md#upgrade-from-an-earlier-build). The database change prevents in-app rollback to 0.2.0. After backing up, 0.2.0 users can check [Settings → General → Updates](https://github.com/ExtraHighEffort-Labs/codeQomposer/blob/prod/docs/user/updating.md).
+**Before upgrading**, quit the app and [back up both data folders](https://github.com/ExtraHighEffort-Labs/codeQomposer/blob/prod/docs/user/install.md#upgrade-from-an-earlier-build). The database change prevents in-app rollback to 0.2.2. After backing up, 0.2.2 users can check [Settings → General → Updates](https://github.com/ExtraHighEffort-Labs/codeQomposer/blob/prod/docs/user/updating.md).
 
-[Try the interactive demo](https://extrahigheffort-labs.github.io/codeqomposer/#demo) · [Windows x64 beta](https://github.com/ExtraHighEffort-Labs/codeQomposer/releases/tag/v0.2.1) · [Setlist practice project](https://extrahigheffort-labs.github.io/codeqomposer/#start) · [Source](https://github.com/ExtraHighEffort-Labs/codeQomposer)
+[Try the interactive demo](https://extrahigheffort-labs.github.io/codeqomposer/#demo) · [Windows x64 beta](https://github.com/ExtraHighEffort-Labs/codeQomposer/releases/tag/v0.2.3) · [Setlist practice project](https://extrahigheffort-labs.github.io/codeqomposer/#start) · [Source](https://github.com/ExtraHighEffort-Labs/codeQomposer)
 
 The Windows installer is unsigned. [Check the SHA-256](https://extrahigheffort-labs.github.io/codeqomposer/#beta) before running it. Bring your own agent account. Provider fees and limits apply.
 
 codeQomposer is an independent, unofficial fork of [T3 Code](https://github.com/pingdotgg/t3code).
 
-## [QomposerChat](https://extrahigheffort-labs.github.io/qomposerchat/) · 0.1.1 source beta
+## [QomposerChat](https://extrahigheffort-labs.github.io/qomposerchat/) · 0.1.2 · Windows x64
 
 **Your agents. One group chat.** Bring DeepSeek Flash and Pro into the same project. Mention a teammate with @, open their desk to see the conversation and pick up where you left off. With Compare enabled, try two approaches in separate Git worktrees.
 
-Runs in your browser on your own computer. The Windows x64 beta builds from source with Node.js and npm. You need your own DeepSeek access for live chats.
+Install once for your Windows user and open a chat from any project folder. Node.js and pnpm are included. The workspace runs locally in your browser. Bring your own DeepSeek access for live conversations.
 
-[See Studio Room](https://extrahigheffort-labs.github.io/qomposerchat/#studio) · [Setup](https://extrahigheffort-labs.github.io/qomposerchat/#setup) · [Source ZIP and checksum](https://github.com/ExtraHighEffort-Labs/QomposerChat/releases/tag/v0.1.1) · [Repository](https://github.com/ExtraHighEffort-Labs/QomposerChat)
+[See Studio Room](https://extrahigheffort-labs.github.io/qomposerchat/#studio) · [Install on Windows](https://github.com/ExtraHighEffort-Labs/QomposerChat/blob/v0.1.2/docs/24-windows-installation.md) · [Windows files and checksums](https://github.com/ExtraHighEffort-Labs/QomposerChat/releases/tag/v0.1.2) · [Repository](https://github.com/ExtraHighEffort-Labs/QomposerChat)
 
 ## [EffortKit](https://extrahigheffort-labs.github.io/effortkit/)
 
